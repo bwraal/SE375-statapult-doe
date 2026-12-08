@@ -1,0 +1,28 @@
+==== Normality: Shapiro-Wilk on residuals ====
+
+	Shapiro-Wilk normality test
+
+data:  diag_df$residual
+W = 0.91665, p-value = 0.01688
+
+==== Constant variance: Levene (median-centred) across the 8 cells ====
+Levene's Test for Homogeneity of Variance (center = median)
+      Df F value Pr(>F)
+group  7  1.0095 0.4493
+      24               
+==== Constant variance: Bartlett across the 8 cells ====
+
+	Bartlett test of homogeneity of variances
+
+data:  distance_in by factor(std_order)
+Bartlett's K-squared = 14.458, df = 7, p-value = 0.04362
+
+==== Largest standardised residuals ====
+# A tibble: 5 × 6
+  run_order treatment    distance_in fitted residual std_res
+      <dbl> <chr>              <dbl>  <dbl>    <dbl>   <dbl>
+1        13 T1 / S4 / H2         101   90.2    10.7     3.45
+2         5 T4 / S1 / H5          10   15.2    -5.25   -1.69
+3        25 T1 / S4 / H2          85   90.2    -5.25   -1.69
+4        11 T4 / S4 / H2          39   44.2    -5.25   -1.69
+5         9 T1 / S4 / H2          86   90.2    -4.25   -1.37

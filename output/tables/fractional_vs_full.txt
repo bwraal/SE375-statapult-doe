@@ -1,0 +1,17 @@
+Analysis of Variance Table
+
+Response: distance_in
+          Df  Sum Sq Mean Sq F value    Pr(>F)    
+A          1  9216.0  9216.0 1019.28 5.627e-13 ***
+B          1 12210.2 12210.2 1350.44 1.057e-13 ***
+C          1  2756.2  2756.2  304.84 6.769e-10 ***
+Residuals 12   108.5     9.0                      
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+# A tibble: 3 × 6
+  term  alias half_estimate full_main full_alias full_main_plus_alias
+  <chr> <chr>         <dbl>     <dbl>      <dbl>                <dbl>
+1 A     BC            -48       -45.6      -2.37                -48  
+2 B     AC             55.3      48.2       7.00                 55.2
+3 C     AB            -26.2     -24.9      -1.37                -26.2
